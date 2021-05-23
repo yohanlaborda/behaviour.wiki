@@ -1,2 +1,2 @@
-Home
-Configuration
+* [Project](http://)
+* [Installation](http://)
