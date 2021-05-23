@@ -2,7 +2,60 @@
 
 You need to add the extension.neon in your PHPStan file settings.
 
-```diff
+```
 includes:
     - vendor/yohanlaborda/behaviour/extension.neon
+```
+
+### Parameters
+
+The rule can be configured with various parameters.
+
+```
+parameters:
+    behaviour:
+        expressions: ["/^.+(Service)$/", "/^.+(Stage)$/"]
+        extensions: ["feature", "features"]
+        maximumIfAllowed: 3
+        maximumLinesInMethod: 20
+```
+
+### Expressions
+
+You can use the regular expression you want to parse the files. By default the files ending in Name**Service**.php and Name**Stage**.php are searched.
+
+```
+parameters:
+    behaviour:
+        expressions: ["/^.+(Service)$/", "/^.+(Stage)$/"]
+```
+
+### Extensions
+
+To change the extension you must configure the extensions parameter, indicating the desired extensions.
+
+```
+parameters:
+    behaviour:
+        extensions: ["feature", "features"]
+```
+
+### Maximum if allowed
+
+Number of ifs allowed in a method of a class.
+
+```
+parameters:
+    behaviour:
+        maximumIfAllowed: 3
+```
+
+### Maximum lines in method
+
+Indicates the number of lines allowed in a method of a class.
+
+```
+parameters:
+    behaviour:
+        maximumLinesInMethod: 20
 ```
