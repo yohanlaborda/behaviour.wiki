@@ -2,7 +2,7 @@
 
 You need to add the extension.neon in your PHPStan file settings.
 
-```
+```neon
 includes:
     - vendor/yohanlaborda/behaviour/extension.neon
 ```
@@ -24,7 +24,7 @@ parameters:
 
 You can use the regular expression you want to parse the files. By default the files ending in Name**Service**.php and Name**Stage**.php are searched.
 
-```
+```neon
 parameters:
     behaviour:
         expressions: ["/^.+(Service)$/", "/^.+(Stage)$/"]
@@ -34,7 +34,7 @@ parameters:
 
 To change the extension you must configure the extensions parameter, indicating the desired extensions.
 
-```
+```neon
 parameters:
     behaviour:
         extensions: ["feature", "features"]
@@ -44,7 +44,7 @@ parameters:
 
 Number of ifs allowed in a method of a class.
 
-```
+```neon
 parameters:
     behaviour:
         maximumIfAllowed: 3
@@ -54,7 +54,7 @@ parameters:
 
 Indicates the number of lines allowed in a method of a class.
 
-```
+```neon
 parameters:
     behaviour:
         maximumLinesInMethod: 20
