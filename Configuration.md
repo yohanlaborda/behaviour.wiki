@@ -11,7 +11,7 @@ includes:
 
 The rule can be configured with various parameters.
 
-```
+```neon
 parameters:
     behaviour:
         expressions: ["/^.+(Service)$/", "/^.+(Stage)$/"]
