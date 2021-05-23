@@ -2,6 +2,6 @@ Composer is used to install the rules, it is required for the operation of the r
 
 You run the following command:
 
-```shell
+```console
 composer require --dev yohanlaborda/behaviour
 ```
