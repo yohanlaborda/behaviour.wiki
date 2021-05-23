@@ -1,1 +1,4 @@
-Welcome to the behaviour wiki!
+# Behaviour
+
+Rules for behaviour test and code smells.
+
