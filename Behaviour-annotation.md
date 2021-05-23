@@ -1,4 +1,4 @@
-## Usage Behaviour
+## Usage @Behaviour
 
 To comply with the `@Behaviour` annotation rule, we must indicate in the public method the annotation with the test file.
 
