@@ -17,7 +17,8 @@ parameters:
         expressions: ["/^.+(Service)$/", "/^.+(Stage)$/"]
         extensions: ["feature", "features"]
         maximumIfAllowed: 3
-        maximumLinesInMethod: 20
+        maximumLinesInMethod: 10
+        maximumLinesInClass: 100
 ```
 
 ### Expressions
@@ -57,5 +58,15 @@ Indicates the number of lines allowed in a method of a class.
 ```neon
 parameters:
     behaviour:
-        maximumLinesInMethod: 20
+        maximumLinesInMethod: 10
+```
+
+### Maximum lines in class
+
+Indicates the number of lines allowed in a class.
+
+```neon
+parameters:
+    behaviour:
+        maximumLinesInClass: 100
 ```
